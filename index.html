@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Water Mechanical | Marine Mechanic & Boat Repair — Port Credit, Mississauga</title>
+  <meta name="description" content="Dave Rudicil — licensed marine mechanic since 1986. Expert engine repair, diagnostics & marine engineering at Port Credit Harbour Marina, Mississauga. All boats. Call (905) 299-6529." />
+  <meta name="keywords" content="marine mechanic Port Credit, boat repair Mississauga, marine engine repair Lake Ontario, boat mechanic Mississauga, marine engineer Port Credit, outboard engine repair, inboard engine repair, boat mechanic Port Credit Harbour Marina, marine mechanical Mississauga, boat repair near me Mississauga" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Blue Water Mechanical" />
+  <link rel="canonical" href="https://bluewatermechanical.ca/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Blue Water Mechanical | Marine Mechanic — Port Credit Harbour Marina" />
+  <meta property="og:description" content="Licensed since 1986. Expert marine engine repair & engineering at Port Credit Harbour Marina, Mississauga. All boats welcome. (905) 299-6529." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bluewatermechanical.ca/" />
+  <meta property="og:locale" content="en_CA" />
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Blue Water Mechanical",
+    "description": "Licensed marine mechanic and engineer serving Port Credit Harbour Marina and Lake Ontario boaters since 1986. Specializing in engine repair, diagnostics, and marine engineering for all boat types.",
+    "url": "https://bluewatermechanical.ca",
+    "telephone": "+19052996529",
+    "priceRange": "$$",
+    "founder": {
+      "@type": "Person",
+      "name": "Dave Rudicil",
+      "jobTitle": "Marine Mechanic & Engineer"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Port Credit Harbour Marina",
+      "addressLocality": "Mississauga",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "43.5509",
+      "longitude": "-79.5827"
+    },
+    "areaServed": [
+      "Port Credit", "Mississauga", "Oakville", "Toronto", "Etobicoke", "Lake Ontario"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Marine Mechanical Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marine Engine Repair"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Outboard Engine Repair"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Inboard Engine Repair"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marine Engineering"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Boat Diagnostics"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Winterization"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pre-Purchase Inspection"}}
+      ]
+    },
+    "sameAs": ["https://bluewatermechanical.ca"]
+  }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #0a1628;
+      --blue: #1a4a8a;
+      --accent: #1e90ff;
+      --light: #e8f4fd;
+      --white: #ffffff;
+      --text: #2c3e50;
+      --muted: #6b7c93;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    /* NAV */
+    nav {
+      background: var(--navy);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      color: var(--white);
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .logo span { color: var(--accent); }
+    nav a {
+      color: #cdd9e8;
+      text-decoration: none;
+      margin-left: 2rem;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      color: var(--white);
+      padding: 5rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--accent);
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #b8d4f0;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      line-height: 1.6;
+    }
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #cde;
+      padding: 0.5rem 1.2rem;
+      border-radius: 2rem;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.9rem 2.5rem;
+      border-radius: 0.4rem;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: background 0.2s, transform 0.1s;
+    }
+    .cta-btn:hover { background: #1478d4; transform: translateY(-1px); }
+
+    /* SECTIONS */
+    section { padding: 4rem 2rem; max-width: 1100px; margin: 0 auto; }
+
+    h2 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+      font-size: 1.05rem;
+    }
+    .divider {
+      width: 50px;
+      height: 3px;
+      background: var(--accent);
+      margin: 0.6rem 0 2rem;
+      border-radius: 2px;
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+    .service-card {
+      background: var(--light);
+      border-radius: 0.6rem;
+      padding: 1.8rem 1.5rem;
+      border-left: 4px solid var(--accent);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .service-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .service-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+    .service-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
+    .service-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+
+    /* ABOUT */
+    .about-section { background: #f7fafd; padding: 4rem 2rem; }
+    .about-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+    .about-text h2 { margin-bottom: 0.4rem; }
+    .about-text p { color: var(--muted); line-height: 1.8; margin-bottom: 1rem; font-size: 1rem; }
+    .badge-list { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
+    .badge {
+      background: var(--navy);
+      color: var(--white);
+      padding: 0.35rem 1rem;
+      border-radius: 2rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .about-card {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 0.8rem;
+      padding: 2.5rem;
+      text-align: center;
+    }
+    .about-card .name { font-size: 1.5rem; font-weight: 800; margin-bottom: 0.3rem; }
+    .about-card .title { color: var(--accent); font-size: 1rem; margin-bottom: 1.2rem; }
+    .about-card .phone-link {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.7rem 1.8rem;
+      border-radius: 0.4rem;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+    }
+    .about-card .marina { color: #8ab4d4; font-size: 0.9rem; margin-top: 1rem; }
+
+    /* CONTACT */
+    .contact-section {
+      background: var(--navy);
+      color: var(--white);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .contact-section h2 { color: var(--white); }
+    .contact-section .section-sub { color: #8ab4d4; }
+    .contact-section .divider { background: var(--accent); margin: 0.6rem auto 2rem; }
+    .contact-grid {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .contact-item {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 0.6rem;
+      padding: 1.5rem 2rem;
+      min-width: 220px;
+    }
+    .contact-item .label { color: var(--accent); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem; }
+    .contact-item a { color: var(--white); text-decoration: none; font-size: 1.1rem; font-weight: 600; }
+    .contact-item a:hover { color: var(--accent); }
+    .contact-item p { color: #cde; font-size: 1rem; line-height: 1.5; }
+
+    /* FOOTER */
+    footer {
+      background: #060e1a;
+      color: #556;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+    }
+    footer span { color: var(--accent); }
+
+    @media (max-width: 700px) {
+      nav a { display: none; }
+      .about-inner { grid-template-columns: 1fr; }
+    }
+
+    /* CONTACT FORM */
+    .contact-form {
+      max-width: 600px;
+      margin: 2rem auto 0;
+      text-align: left;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .form-group { display: flex; flex-direction: column; margin-bottom: 1rem; }
+    .form-group label { color: #8ab4d4; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.4rem; }
+    .form-group input, .form-group textarea {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 0.4rem;
+      padding: 0.75rem 1rem;
+      color: var(--white);
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border 0.2s;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .submit-btn {
+      width: 100%;
+      background: var(--accent);
+      color: var(--white);
+      border: none;
+      padding: 0.9rem;
+      border-radius: 0.4rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .submit-btn:hover { background: #1478d4; }
+    .form-msg { text-align: center; margin-top: 1rem; font-size: 0.95rem; display: none; }
+    .form-msg.success { color: #4caf50; }
+    .form-msg.error { color: #f44336; }
+    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Blue<span>Water</span> Mechanical</div>
+  <div>
+    <a href="services.html">All Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="location-badge">📍 Port Credit Harbour Marina, Mississauga</div>
+  <h1>Marine Mechanical<br>You Can Count On</h1>
+  <p>Expert boat engine repair, diagnostics, and marine engineering at Port Credit Harbour Marina. Serving Mississauga, Oakville &amp; Lake Ontario boaters since 1986.</p>
+  <a href="tel:+19052996529" class="cta-btn">📞 Call Dave — (905) 299-6529</a>&nbsp;&nbsp;<a href="services.html" class="cta-btn" style="background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3)">View All Services</a>
+</div>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="divider"></div>
+  <p class="section-sub">Full-service marine mechanical for all makes and models.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>Engine Repair & Rebuild</h3>
+      <p>Inboard, outboard, and sterndrive engines. Full diagnostics, repairs, and complete rebuilds done right.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚙️</div>
+      <h3>Marine Engineering</h3>
+      <p>Professional marine engineering services. Complex mechanical problems diagnosed and solved with precision.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛥️</div>
+      <h3>All Boats Welcome</h3>
+      <p>Powerboats, sailboats, pontoons, fishing boats — if it floats and has an engine, Dave can fix it.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔍</div>
+      <h3>Diagnostics & Inspection</h3>
+      <p>Pre-purchase inspections, seasonal tune-ups, and thorough diagnostics before issues become expensive.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌊</div>
+      <h3>Winterization & Commissioning</h3>
+      <p>Proper end-of-season winterization and spring commissioning to protect your investment year-round.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚡</div>
+      <h3>Electrical & Fuel Systems</h3>
+      <p>Marine electrical troubleshooting, fuel system repairs, and bilge pump servicing.</p>
+    </div>
+  </div>
+</section>
+
+<div class="about-section" id="about">
+  <div class="about-inner">
+    <div class="about-text">
+      <h2>About Dave</h2>
+      <div class="divider"></div>
+      <p>Dave Rudicil is a seasoned marine mechanic and engineer based at Port Credit Harbour Marina on Lake Ontario. Licensed since 1986 and with decades of hands-on experience working on everything from weekend runabouts to serious performance boats, Dave brings a level of expertise and honesty that's hard to find.</p>
+      <p>No upselling. No runaround. Just straight talk and solid work — exactly what boat owners deserve.</p>
+      <div class="badge-list">
+        <span class="badge">Marine Engineer</span>
+        <span class="badge">All Makes & Models</span>
+        <span class="badge">Port Credit Marina</span>
+        <span class="badge">Lake Ontario</span>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="name">Dave Rudicil</div>
+      <div class="title">Marine Mechanic & Engineer</div>
+      <p style="color:#8ab4d4; font-size:0.95rem; line-height:1.6;">Available for repairs, diagnostics, and consultations. Call or text directly to get on the schedule.</p>
+      <br>
+      <a href="tel:+19052996529" class="phone-link">(905) 299-6529</a>
+      <div class="marina">📍 Port Credit Harbour Marina<br>Mississauga, ON</div>
+    </div>
+  </div>
+</div>
+
+<div class="contact-section" id="contact">
+  <h2>Get In Touch</h2>
+  <div class="divider"></div>
+  <p class="section-sub">Ready to get your boat sorted? Reach out directly.</p>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <div class="label">Phone / Text</div>
+      <a href="tel:+19052996529">(905) 299-6529</a>
+    </div>
+    <div class="contact-item">
+      <div class="label">Location</div>
+      <p>Port Credit Harbour Marina<br>Mississauga, ON</p>
+    </div>
+  </div>
+
+  <form class="contact-form" id="contactForm">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="John Smith" required />
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="(416) 555-0100" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="you@email.com" required />
+    </div>
+    <div class="form-group">
+      <label for="message">What do you need help with?</label>
+      <textarea id="message" name="message" placeholder="Tell Dave about your boat and what's going on..." required></textarea>
+    </div>
+    <button type="submit" class="submit-btn">Send Inquiry</button>
+    <div class="form-msg success" id="successMsg">✅ Message sent! We'll be in touch soon.</div>
+    <div class="form-msg error" id="errorMsg">❌ Something went wrong. Please call directly at (905) 299-6529.</div>
+  </form>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      var btn = this.querySelector(".submit-btn");
+      btn.textContent = "Sending...";
+      btn.disabled = true;
+      var data = new FormData(this);
+      fetch("contact.php", { method: "POST", body: data })
+        .then(r => r.text())
+        .then(t => {
+          if (t === "success") {
+            document.getElementById("successMsg").style.display = "block";
+            this.reset();
+          } else {
+            document.getElementById("errorMsg").style.display = "block";
+          }
+          btn.textContent = "Send Inquiry";
+          btn.disabled = false;
+        })
+        .catch(() => {
+          document.getElementById("errorMsg").style.display = "block";
+          btn.textContent = "Send Inquiry";
+          btn.disabled = false;
+        });
+    });
+  </script>
+</div>
+
+<div style="background:#060e1a; color:#445; padding:1.5rem 2rem; font-size:0.82rem; line-height:1.8; text-align:center;">
+  <strong style="color:#556;">Service Areas:</strong> Port Credit · Mississauga · Oakville · Etobicoke · Toronto · Lake Ontario &nbsp;|&nbsp;
+  <strong style="color:#556;">Services:</strong> Marine Engine Repair · Outboard &amp; Inboard Engines · Marine Engineering · Boat Diagnostics · Winterization · Pre-Purchase Inspections
+</div>
+<footer>
+  &copy; 2026 <span>Blue Water Mechanical</span> — Port Credit Harbour Marina, Mississauga, ON
+</footer>
+
+</body>
+</html>
